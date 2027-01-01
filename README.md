@@ -14,14 +14,21 @@
 1. リポジトリをクローンする
 
    ```bash
-   git clone <リポジトリのURL>
+   git clone git@github.com:yoko-bessho/task-app.git
    cd task-app
    ```
 
-2. `.env` を用意する
+2. `.env` を用意し、データベース接続情報を編集する
 
    ```bash
    cp .env.example .env
+   ```
+
+   ```
+    DB_HOST=mysql
+    DB_PORT=3306
+    DB_DATABASE=task_app
+    DB_PASSWORD=your_password
    ```
 
 3. 依存パッケージをインストールする（初回は `vendor` がないため Docker 経由で実行）
